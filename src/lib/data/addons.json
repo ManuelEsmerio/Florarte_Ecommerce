@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "addon-balloon",
+    "name": "Festive Balloon",
+    "price": 5.99,
+    "image": "addon-balloon"
+  },
+  {
+    "id": "addon-chocolate",
+    "name": "Gourmet Chocolates",
+    "price": 12.99,
+    "image": "addon-chocolate"
+  },
+  {
+    "id": "addon-card",
+    "name": "Personalized Card",
+    "price": 3.99,
+    "image": "addon-card"
+  },
+  {
+    "id": "addon-teddy",
+    "name": "Cute Teddy Bear",
+    "price": 15.99,
+    "image": "addon-teddy"
+  }
+]

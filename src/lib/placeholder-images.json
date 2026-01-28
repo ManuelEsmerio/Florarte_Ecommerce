@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A stunning arrangement of colorful flowers.",
+      "imageUrl": "https://images.unsplash.com/photo-1612526031467-2b6bf1f49961?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmbG93ZXIlMjBhcnJhbmdlbWVudHxlbnwwfHx8fDE3Njk2MjY1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flower arrangement"
+    },
+    {
+      "id": "product-1",
+      "description": "Pastel Dreams Bouquet main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1626976109816-08cef8600d7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwYXN0ZWwlMjBib3VxdWV0fGVufDB8fHx8MTc2OTYyNjUyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pastel bouquet"
+    },
+    {
+      "id": "product-2",
+      "description": "Ruby Radiance Bouquet main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1714153971428-c2fd03442937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyZWQlMjBib3VxdWV0fGVufDB8fHx8MTc2OTYyNjUyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "red bouquet"
+    },
+    {
+      "id": "product-3",
+      "description": "Sunshine Yellow Bouquet main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1665089475920-4582c67a3157?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx5ZWxsb3clMjBib3VxdWV0fGVufDB8fHx8MTc2OTYyNjUyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yellow bouquet"
+    },
+    {
+      "id": "product-4",
+      "description": "Ocean Whisper Bouquet main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1728210225316-b1bda13607b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibHVlJTIwYm91cXVldHxlbnwwfHx8fDE3Njk2MjY1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue bouquet"
+    },
+    {
+      "id": "product-5",
+      "description": "Classic White Elegance main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1648854607533-d6ff6af33b47?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3aGl0ZSUyMGJvdXF1ZXR8ZW58MHx8fHwxNzY5NjI2NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "white bouquet"
+    },
+    {
+      "id": "product-6",
+      "description": "Vibrant Mix Bouquet main image.",
+      "imageUrl": "https://images.unsplash.com/photo-1708604378427-a06673e5cc0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGJvdXF1ZXR8ZW58MHx8fHwxNzY5NjE4OTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful bouquet"
+    },
+    {
+      "id": "addon-balloon",
+      "description": "A festive balloon.",
+      "imageUrl": "https://images.unsplash.com/photo-1612038750554-db2fa5d68752?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzaGlueSUyMGJhbGxvb258ZW58MHx8fHwxNzY5NjI2NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shiny balloon"
+    },
+    {
+      "id": "addon-chocolate",
+      "description": "A box of gourmet chocolates.",
+      "imageUrl": "https://images.unsplash.com/photo-1687795097254-f019f9d7fd17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjaG9jb2xhdGUlMjBib3h8ZW58MHx8fHwxNzY5NTgzMzAzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chocolate box"
+    },
+    {
+      "id": "addon-card",
+      "description": "A greeting card.",
+      "imageUrl": "https://images.unsplash.com/photo-1544137469-e45be1c41f7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxncmVldGluZyUyMGNhcmR8ZW58MHx8fHwxNzY5NjI2NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "greeting card"
+    },
+    {
+      "id": "addon-teddy",
+      "description": "A cute teddy bear.",
+      "imageUrl": "https://images.unsplash.com/photo-1641085809270-71f722611ce1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWRkeSUyMGJlYXJ8ZW58MHx8fHwxNzY5NjI2NTI4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teddy bear"
+    },
+    {
+      "id": "success-icon",
+      "description": "A beautiful flower arrangement symbolizing a successful order.",
+      "imageUrl": "https://images.unsplash.com/photo-1541275055241-329bbdf9a191?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmbG93ZXJzfGVufDB8fHx8MTc2OTYyNjUyOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flowers"
+    }
+  ]
 }

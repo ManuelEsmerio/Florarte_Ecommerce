@@ -1,0 +1,84 @@
+
+[
+  {
+    "id": "1",
+    "name": "Pastel Dreams Bouquet",
+    "description": "A dreamy mix of soft-hued roses and lilies.",
+    "longDescription": "Indulge in the soft elegance of the Pastel Dreams Bouquet. This enchanting arrangement features a beautiful blend of pastel-colored roses, fragrant lilies, and complementary seasonal greens. It's the perfect way to convey gentle affection and warm wishes.",
+    "price": 59.99,
+    "images": ["product-1"],
+    "variants": [
+      { "id": "size-standard-1", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-1", "name": "Size", "value": "Deluxe", "priceModifier": 15 },
+      { "id": "size-premium-1", "name": "Size", "value": "Premium", "priceModifier": 30 }
+    ],
+    "defaultVariant": "size-standard-1"
+  },
+  {
+    "id": "2",
+    "name": "Ruby Radiance Bouquet",
+    "description": "A passionate display of deep red roses.",
+    "longDescription": "Ignite the passion with our Ruby Radiance Bouquet. A classic and timeless expression of love, this arrangement is filled with dozens of luscious, deep red roses. Each bloom is carefully selected for its freshness and velvety texture, creating a truly unforgettable romantic gesture.",
+    "price": 79.99,
+    "images": ["product-2"],
+    "variants": [
+      { "id": "size-standard-2", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-2", "name": "Size", "value": "Deluxe", "priceModifier": 20 },
+      { "id": "size-premium-2", "name": "Size", "value": "Premium", "priceModifier": 40 }
+    ],
+    "defaultVariant": "size-standard-2"
+  },
+  {
+    "id": "3",
+    "name": "Sunshine Yellow Bouquet",
+    "description": "Brighten their day with vibrant yellow blooms.",
+    "longDescription": "Send a ray of sunshine with this cheerful bouquet. Bursting with vibrant yellow tulips, sunny daisies, and golden solidago, it’s a pure expression of joy and friendship. Perfect for celebrations, get-well wishes, or just because.",
+    "price": 49.99,
+    "images": ["product-3"],
+    "variants": [
+      { "id": "size-standard-3", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-3", "name": "Size", "value": "Deluxe", "priceModifier": 12 }
+    ],
+    "defaultVariant": "size-standard-3"
+  },
+  {
+    "id": "4",
+    "name": "Ocean Whisper Bouquet",
+    "description": "A calming collection of blue and white flowers.",
+    "longDescription": "Capture the serenity of the sea with the Ocean Whisper Bouquet. This calming arrangement combines delicate blue hydrangeas, crisp white lilies, and hints of lavender statice. It’s a tranquil and sophisticated choice for conveying sympathy, peace, or simple elegance.",
+    "price": 65.99,
+    "images": ["product-4"],
+    "variants": [
+      { "id": "size-standard-4", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-4", "name": "Size", "value": "Deluxe", "priceModifier": 18 }
+    ],
+    "defaultVariant": "size-standard-4"
+  },
+  {
+    "id": "5",
+    "name": "Classic White Elegance",
+    "description": "Timeless beauty with pure white arrangements.",
+    "longDescription": "Elegance in its purest form. Our Classic White Elegance arrangement is a sophisticated mix of pristine white roses, calla lilies, and orchids. Its timeless beauty makes it suitable for weddings, anniversaries, or as a statement piece for your home.",
+    "price": 89.99,
+    "images": ["product-5"],
+    "variants": [
+      { "id": "size-standard-5", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-5", "name": "Size", "value": "Deluxe", "priceModifier": 25 },
+      { "id": "size-premium-5", "name": "Size", "value": "Premium", "priceModifier": 50 }
+    ],
+    "defaultVariant": "size-standard-5"
+  },
+  {
+    "id": "6",
+    "name": "Vibrant Mix Bouquet",
+    "description": "A festive explosion of assorted colorful flowers.",
+    "longDescription": "Celebrate life’s vibrant moments with this explosion of color. The Vibrant Mix Bouquet is a lively assortment of gerbera daisies, purple irises, orange roses, and hot pink carnations. It's a party in a vase, guaranteed to bring a smile to anyone's face.",
+    "price": 55.99,
+    "images": ["product-6"],
+    "variants": [
+      { "id": "size-standard-6", "name": "Size", "value": "Standard", "priceModifier": 0 },
+      { "id": "size-deluxe-6", "name": "Size", "value": "Deluxe", "priceModifier": 15 }
+    ],
+    "defaultVariant": "size-standard-6"
+  }
+]
